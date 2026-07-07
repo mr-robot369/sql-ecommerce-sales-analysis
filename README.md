@@ -114,8 +114,10 @@ ecommerce-sales-analytics/
 │   └── views.sql
 │
 ├── queries/
-│   ├── business_queries.sql
-│   └── advanced_queries.sql
+│   ├── queries_p1.sql
+│   ├── queries_p2.sql
+│   ├── queries_p3.sql
+│   └── queries_p4.sql
 │
 ├── dashboard/
 │   ├── Ecommerce_Sales_Dashboard.pbix
