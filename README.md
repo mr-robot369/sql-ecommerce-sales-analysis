@@ -13,7 +13,7 @@ Business Insights
 
 ## Dashboard
 
-![E-Commerce Sales Dashboard](dashboard.png)
+![E-Commerce Sales Dashboard](dashboard/dashboard.png)
 
 ## Key Features
 
